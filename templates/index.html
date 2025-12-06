@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mascota IA - Agente de Percepciones</title>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h3>🤖 Agente Basado en Percepciones</h3>
+    <h1> Tu Mascota Virtual 🐶 </h1>
+    <div class="screen">
+        <div id="mascota-img" class="emoji">🐶</div>
+        <div id="mascota-estado" class="status-text">Esperando interacción...</div>
+    </div>
+
+    <div class="controls">
+        <button class="btn-feed" onclick="enviarPercepcion('comida')">🍖 Dar Comida</button>
+        <button class="btn-play" onclick="enviarPercepcion('jugar')">🎾 Jugar</button>
+        <button class="btn-hit" onclick="enviarPercepcion('golpe')">👊 Golpear</button>
+    </div>
+    
+    <div>
+        <button class="btn-reset" onclick="location.reload()">🔄 Reiniciar Agente</button>
+    </div>
+
+    <div class="memory-log">
+        <strong>Memoria del Agente (Percepciones):</strong>
+        <p id="log-memoria">[]</p>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
